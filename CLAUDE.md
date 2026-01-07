@@ -7,6 +7,7 @@
 **Purpose**: Collaborative content structuring agent
 **Status**: Development (ralph-loop autonomous build)
 **Repository**: https://github.com/MatthewSnow2/blaster
+**Local Path**: /home/ubuntu/projects/mcp/blaster
 
 ## How It Works
 

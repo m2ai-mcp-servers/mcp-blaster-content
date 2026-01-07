@@ -7,6 +7,7 @@
 **Purpose**: Collaborative content structuring agent that transforms sparse user input into full, engaging articles
 **Development Method**: Built using ralph-loop autonomous development
 **Repository**: https://github.com/MatthewSnow2/blaster
+**Local Path**: /home/ubuntu/projects/mcp/blaster
 
 ### How It Works
 ```
