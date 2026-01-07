@@ -3,37 +3,71 @@
 ## Project Overview
 
 **Name**: Blaster
-**Type**: Content Quality Agent
-**Architecture**: Ralph Loop (stop hook pattern)
-**Status**: Planning / Early Development
+**Type**: Python MCP Server (Teletran1 module)
+**Purpose**: Collaborative content structuring agent
+**Status**: Development (ralph-loop autonomous build)
+**Repository**: https://github.com/MatthewSnow2/blaster
 
-## Objectives
+## How It Works
 
-- Build a content quality evaluation system
-- Leverage Ralph Wiggum loop for iterative improvement
-- Tech stack: TBD (pending architecture discussion)
+```
+You → Claude Desktop/Code → Blaster MCP tools → Structured content
+```
 
-## Key Concepts
+- **Interface**: Claude Desktop or Claude Code (no separate UI needed)
+- **Pattern**: Collaborative - you provide ideas, Blaster provides structure
+- **Access**: Configure in Claude Desktop/Code MCP settings
 
-### Ralph Loop Architecture
-The Ralph Wiggum pattern uses a stop hook to intercept Claude's exit attempts, re-injecting the original prompt to continue iteration until:
-1. Max iterations reached
-2. Completion promise found in output
-3. User cancels with `/cancel-ralph`
+## Architecture Decisions
 
-### Content Quality Agent
-- Evaluates content against quality metrics
-- Iteratively improves until quality threshold met
-- Feedback mechanism: TBD
+### Language: Python (Standard MCP SDK)
+- Aligns with Anthropic MCP Engineer role positioning
+- Matches Teletran1 ecosystem (Idea Triage pattern)
+- Portfolio depth over breadth
 
-## Open Questions
+### Development Method: Ralph-Loop
+- Autonomous iterative development
+- Token tracking for community lessons learned post
+- See BLUEPRINT.md for phases and checkboxes
+- See TOKEN_LOG.md for usage tracking
 
-1. **Tech stack** - FastAPI? Pure Python? Node.js?
-2. **Content types** - What content is being evaluated?
-3. **Quality metrics** - How is "quality" defined?
-4. **Feedback mechanism** - Human, automated, or hybrid?
+## MCP Tools (5)
+
+| Tool | Purpose |
+|------|---------|
+| `generate_outline` | Topic → structured article outline |
+| `expand_section` | Brief description → full content |
+| `check_completeness` | Flag thin/incomplete sections |
+| `score_engagement` | Hook/flow/takeaway scoring |
+| `format_for_platform` | LinkedIn/Medium/Dev.to optimization |
+
+## Teletran1 Ecosystem
+
+```
+Teletran1 (Orchestrator)
+├── Perceptor (memory/context)
+├── Sky-lynx (meta-learning)
+├── Idea Triage (conversation intelligence)
+├── Blaster (content structuring)  ← THIS
+└── Grimlock (task execution)
+```
+
+## Key Files
+
+- `BLUEPRINT.md` - Development phases with checkboxes
+- `TOKEN_LOG.md` - Token usage tracking during build
+- `src/blaster_mcp/` - MCP server source code
+- `tests/` - Test suite
+
+## Reference Patterns
+
+When implementing, follow patterns from:
+- `/home/ubuntu/projects/grimlock/output/test-python-mcp/` - MCP server template
+- `/home/ubuntu/projects/grimlock/output/test-python-mcp/src/test_python_mcp/errors/` - Error handling
 
 ## Development Notes
 
-- Project created: 2026-01-07
-- GitHub: https://github.com/MatthewSnow2/blaster
+- Created: 2026-01-07
+- Method: ralph-loop autonomous development
+- Max iterations: 40
+- Completion promise: BLASTER_COMPLETE
