@@ -18,35 +18,84 @@ Blaster transforms sparse user input into full, engaging articles through 5 spec
 
 ## Installation
 
+### Quick Start (Recommended)
+
 ```bash
-# Clone the repository
-git clone https://github.com/MatthewSnow2/blaster.git
-cd blaster
-
-# Create virtual environment
-python3 -m venv .venv
-source .venv/bin/activate  # On Windows: .venv\Scripts\activate
-
-# Install with development dependencies
-pip install -e ".[dev]"
+npx blaster-mcp
 ```
 
-## Configuration
+This automatically:
+- Detects Python 3.11+
+- Creates virtual environment
+- Installs dependencies
+- Runs the server
 
-Add to your Claude Desktop configuration (`claude_desktop_config.json`):
+### Global Installation
+
+```bash
+npm install -g blaster-mcp
+```
+
+### Claude Desktop Configuration
+
+Add to your `claude_desktop_config.json`:
 
 ```json
 {
   "mcpServers": {
     "blaster": {
-      "command": "/path/to/blaster/.venv/bin/python",
-      "args": ["-m", "blaster.server"]
+      "command": "npx",
+      "args": ["blaster-mcp"]
     }
   }
 }
 ```
 
-Or for Claude Code, add to your MCP settings.
+Or if globally installed:
+
+```json
+{
+  "mcpServers": {
+    "blaster": {
+      "command": "blaster-mcp"
+    }
+  }
+}
+```
+
+### Claude Code Configuration
+
+Add to your MCP settings:
+
+```json
+{
+  "mcpServers": {
+    "blaster": {
+      "command": "npx",
+      "args": ["blaster-mcp"]
+    }
+  }
+}
+```
+
+### Manual Development Setup
+
+```bash
+# Clone the repository
+git clone https://github.com/MatthewSnow2/blaster.git
+cd blaster
+
+# Install (runs setup automatically)
+npm install
+
+# Or run setup manually
+npm run postinstall
+```
+
+## Requirements
+
+- **Node.js 18+** (for npm tooling)
+- **Python 3.11+** (automatically detected)
 
 ## Usage Examples
 

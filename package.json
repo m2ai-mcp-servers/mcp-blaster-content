@@ -1,0 +1,30 @@
+{
+  "name": "blaster-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for collaborative content structuring",
+  "type": "module",
+  "bin": {
+    "blaster-mcp": "./bin/blaster.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "!src/**/__pycache__/",
+    "!src/**/*.pyc",
+    "pyproject.toml",
+    "README.md"
+  ],
+  "scripts": {
+    "postinstall": "node bin/setup.js"
+  },
+  "keywords": ["mcp", "claude", "content", "ai", "writing", "anthropic"],
+  "author": "Matthew Snow",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MatthewSnow2/blaster.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
