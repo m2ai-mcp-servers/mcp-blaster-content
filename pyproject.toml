@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "blaster"
+name = "mcp-blaster-content"
 version = "0.1.0"
 description = "Python MCP Server for collaborative content structuring"
 readme = "README.md"
@@ -39,12 +39,12 @@ dev = [
 ]
 
 [project.scripts]
-blaster = "blaster.server:main"
+mcp-blaster-content = "blaster.server:main"
 
 [project.urls]
-Homepage = "https://github.com/MatthewSnow2/blaster"
-Documentation = "https://github.com/MatthewSnow2/blaster#readme"
-Repository = "https://github.com/MatthewSnow2/blaster"
+Homepage = "https://github.com/m2ai-mcp-servers/mcp-blaster-content"
+Documentation = "https://github.com/m2ai-mcp-servers/mcp-blaster-content#readme"
+Repository = "https://github.com/m2ai-mcp-servers/mcp-blaster-content"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/blaster"]
